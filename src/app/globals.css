@@ -1,0 +1,16 @@
+/* app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  direction: rtl;
+}
+
+select option {
+  font-family: 'Amiri', 'Traditional Arabic', serif;
+}
