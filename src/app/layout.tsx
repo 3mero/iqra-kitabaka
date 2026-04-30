@@ -5,7 +5,6 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'معرض الآيات القرآنية',
   description: 'عرض نصوص القرآن الكريم داخل إطارات إسلامية جميلة',
-  dir: 'rtl',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
